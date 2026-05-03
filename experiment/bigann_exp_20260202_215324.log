@@ -1,0 +1,23 @@
+nohup: ignoring input
+切换到全局工作目录: /mnt/save/bigann
+检查必要目录...
+创建日志目录: /mnt/save/bigann/record
+BIGANN实验脚本开始执行: Mon Feb  2 09:53:24 PM CST 2026
+
+步骤1: 构建磁盘索引...
+检查磁盘索引文件是否存在...
+  缺少文件: bigann_index_disk.index
+  缺少文件: bigann_index_mem.index.tags
+  文件存在: bigann_index_pq_compressed.bin
+  文件存在: bigann_index_pq_pivots.bin
+缺少 2 个文件，执行磁盘索引构建...
+执行命令: /mnt/PipeANN/build/tests/build_disk_index uint8 /mnt/data/bigann/bigann_base.bbin bigann_index 96 128 16 160 32 l2 pq
+[index_build_utils.cpp:416:INFO] Starting index build: R=96 L=128 Build RAM budget: 160GB T: 32 bytes per neighbor: 16 Final index will be in multiple files
+[pq_nbr.h:118:INFO] File: /mnt/data/bigann/bigann_base.bbin has: 1000000000 points.
+[pq_nbr.h:119:INFO] Using 16 PQ chunks.
+[pq_nbr.h:129:INFO] Generating PQ pivots with training data of size: 255012
+[pq_nbr.h:330:INFO] Kmeans time: 4.27912s.
+[pq_nbr.h:350:INFO] Saved pq pivot to bigann_index_pq_pivots.bin of size 136292B.
+[pq_nbr.h:134:INFO] Pivots generated in 231.473s.
+[pq_table.h:125:INFO] Loaded PQ Pivots: #centroids: 256, #dims: 128, #chunks: 16
+错误: 步骤1失败，退出码: 143

@@ -1,0 +1,58 @@
+切换到全局工作目录: /mnt/save/bigann
+检查必要目录...
+创建日志目录: /mnt/save/bigann/record
+BIGANN实验脚本开始执行: Sun May  3 10:13:35 AM CST 2026
+
+
+步骤: 搜索磁盘索引...
+创建搜索日志目录: /mnt/save/bigann/record/search_2026-05-03_10-13-35
+执行 topk=1 的搜索...
+执行命令: /mnt/PipeANN/build/tests/search_disk_index uint8 bigann_index 8 32 /mnt/data/bigann/bigann_query.bbin /mnt/data/bigann/bigann_groundtruth.bin 1 l2 pq 2 0 25 27 29 31 33 35 37 39 41 43 45 50 55 60 70 80 90 100 110 120 130 140 150 175 200 250 300 350 400
+Search parameters: #threads: 8,  beamwidth: 32
+[ssd_index.cpp:29:INFO] Use PQNeighbor as neighbor handler, metric: l2
+[ssd_index_defs.h:89:INFO] Loading metadata from disk index, sharded: 0
+[ssd_index_defs.h:72:INFO] Max npts: 1000000000 Npoints: 1000000000 Entry point: 614646621 Data dim: 128 Range: 96
+[ssd_index_defs.h:74:INFO] Max node len: 516 Nnodes per sector: 7 Npts cur shard: 1000000000 Label size: 0
+[ssd_index.h:85:INFO] Size per IO: 4096
+[ssd_index.h:91:INFO] Cur location: 1000000001
+[ssd_index.h:96:INFO] Automatically set the update-related parameters.
+[utils.h:346:INFO] IndexBuildParameters with L: 128 R: 96 C: 384 alpha: 1.2 num_threads: 0 beam_width: 4 saturate_graph: 1
+[pq_nbr.h:86:INFO] PQ Pivots offset: 0 PQ Vectors offset: 0
+[pq_nbr.h:91:INFO] Load compressed vectors from file: bigann_index_pq_compressed.bin offset: 0 num points: 1000000000 n_chunks: 16
+[pq_table.h:125:INFO] Loaded PQ Pivots: #centroids: 256, #dims: 128, #chunks: 16
+[ssd_index.cpp:70:INFO] Init buffers for 8 threads, setup 16 buffers.
+[ssd_index.cpp:216:INFO] bigann_index_partition.bin.aligned does not exist, use equal partition mapping
+[ssd_index.cpp:229:INFO] Page layout loaded.
+[ssd_index.cpp:159:INFO] Loading tags from bigann_index_disk.index.tags
+[ssd_index.cpp:239:INFO] Tags file not found. Using equal mapping
+[ssd_index.cpp:164:INFO] SSDIndex loaded successfully.
+     L   I/O Width         QPS  AvgLat(us)     P99 Lat   Mean Hops    Mean IOs    Recall@1
+=========================================================================================
+    25          32      693.67    11483.29    22584.00        0.00       77.07       80.65
+    27          32      629.73    12652.14    21942.00        0.00       79.44       81.68
+    29          32      610.91    13034.65    26824.00        0.00       81.83       83.05
+    31          32      595.34    13375.64    26476.00        0.00       84.00       83.92
+    33          32      578.93    13756.24    27106.00        0.00       86.38       84.51
+    35          32      564.34    14108.89    27909.00        0.00       88.59       85.45
+    37          32      550.48    14465.45    28486.00        0.00       90.83       86.01
+    39          32      535.29    14878.25    29342.00        0.00       93.44       86.73
+    41          32      522.48    15242.94    29137.00        0.00       95.69       86.87
+    43          32      511.99    15557.12    30040.00        0.00       97.70       87.61
+    45          32      498.40    15980.56    30073.00        0.00      100.32       88.07
+    50          32      473.40    16826.72    30456.00        0.00      105.62       89.10
+    55          32      451.90    17628.49    30604.00        0.00      110.66       89.88
+    60          32      430.63    18499.88    31789.00        0.00      116.13       90.63
+    70          32      396.02    20115.90    37444.00        0.00      126.26       91.72
+    80          32      363.09    21933.26    40535.00        0.00      135.80       92.71
+    90          32      342.30    23260.96    39803.00        0.00      146.08       93.53
+   100          32      321.06    24796.48    40465.00        0.00      155.72       94.15
+   110          32      304.01    26195.78    44607.00        0.00      164.51       94.80
+   120          32      285.51    27893.12    47083.00        0.00      175.13       95.18
+   130          32      270.94    29390.47    49373.00        0.00      184.53       95.50
+   140          32      258.29    30837.45    49674.00        0.00      193.59       95.70
+   150          32      246.40    32328.62    51166.00        0.00      202.93       95.93
+   175          32      220.46    36136.68    58859.00        0.00      226.81       96.55
+   200          32      199.78    39889.26    60653.00        0.00      250.28       96.95
+   250          32      167.59    47559.66    70333.00        0.00      298.36       97.57
+   300          32      144.01    55330.80    79953.00        0.00      347.18       97.91
+   350          32      126.42    63032.93    89464.00        0.00      395.51       98.19

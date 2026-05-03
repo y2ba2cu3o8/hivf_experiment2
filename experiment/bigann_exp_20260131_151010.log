@@ -1,0 +1,137 @@
+nohup: ignoring input
+切换到全局工作目录: /mnt/save/bigann
+检查必要目录...
+创建日志目录: /mnt/save/bigann/record
+BIGANN实验脚本开始执行: Sat Jan 31 03:10:10 PM CST 2026
+
+步骤1: 构建磁盘索引...
+检查磁盘索引文件是否存在...
+  缺少文件: bigann_index_disk.index
+  缺少文件: bigann_index_mem.index.tags
+  文件存在: bigann_index_pq_compressed.bin
+  文件存在: bigann_index_pq_pivots.bin
+缺少 2 个文件，执行磁盘索引构建...
+执行命令: /mnt/PipeANN/build/tests/build_disk_index uint8 /mnt/data/bigann/bigann_base.bbin bigann_index 96 128 32 32 32 l2 pq
+[index_build_utils.cpp:416:INFO] Starting index build: R=96 L=128 Build RAM budget: 32GB T: 32 bytes per neighbor: 32 Final index will be in multiple files
+[pq_nbr.h:118:INFO] File: /mnt/data/bigann/bigann_base.bbin has: 1000000000 points.
+[pq_nbr.h:119:INFO] Using 32 PQ chunks.
+[pq_nbr.h:129:INFO] Generating PQ pivots with training data of size: 255215
+[pq_nbr.h:330:INFO] Kmeans time: 5.32979s.
+[pq_nbr.h:350:INFO] Saved pq pivot to bigann_index_pq_pivots.bin of size 136356B.
+[pq_nbr.h:134:INFO] Pivots generated in 235.625s.
+[pq_table.h:125:INFO] Loaded PQ Pivots: #centroids: 256, #dims: 128, #chunks: 32
+[pq_nbr.h:140:INFO] Compressed data written in: 2085.54s.
+[partition.cpp:312:INFO] Processing global k-means (kmeans_partitioning Step)
+[partition.cpp:184:INFO] Estimated cluster sizes: 
+6.32994e+08 6.8876e+08 6.77185e+08 
+[partition.cpp:329:INFO] With 3 parts, max estimated RAM usage: 325.142GB, budget given is 32
+[partition.cpp:312:INFO] Processing global k-means (kmeans_partitioning Step)
+[partition.cpp:184:INFO] Estimated cluster sizes: 
+6.01721e+08 4.7564e+08 3.81705e+08 5.40575e+08 
+[partition.cpp:329:INFO] With 4 parts, max estimated RAM usage: 284.054GB, budget given is 32
+[partition.cpp:312:INFO] Processing global k-means (kmeans_partitioning Step)
+[partition.cpp:184:INFO] Estimated cluster sizes: 
+3.80134e+08 4.59792e+08 3.85925e+08 3.27028e+08 4.47047e+08 
+[partition.cpp:329:INFO] With 5 parts, max estimated RAM usage: 217.054GB, budget given is 32
+[partition.cpp:312:INFO] Processing global k-means (kmeans_partitioning Step)
+[partition.cpp:184:INFO] Estimated cluster sizes: 
+2.43712e+08 3.47579e+08 3.58349e+08 3.89271e+08 2.64216e+08 3.97024e+08 
+[partition.cpp:329:INFO] With 6 parts, max estimated RAM usage: 187.423GB, budget given is 32
+[partition.cpp:312:INFO] Processing global k-means (kmeans_partitioning Step)
+[partition.cpp:184:INFO] Estimated cluster sizes: 
+3.34095e+08 3.24549e+08 2.15693e+08 3.51794e+08 3.67542e+08 1.73765e+08 2.3239e+08 
+[partition.cpp:329:INFO] With 7 parts, max estimated RAM usage: 173.505GB, budget given is 32
+[partition.cpp:312:INFO] Processing global k-means (kmeans_partitioning Step)
+[partition.cpp:184:INFO] Estimated cluster sizes: 
+3.24304e+08 2.47666e+08 2.51287e+08 2.60004e+08 2.0589e+08 2.09492e+08 2.10937e+08 2.91039e+08 
+[partition.cpp:329:INFO] With 8 parts, max estimated RAM usage: 153.094GB, budget given is 32
+[partition.cpp:312:INFO] Processing global k-means (kmeans_partitioning Step)
+[partition.cpp:184:INFO] Estimated cluster sizes: 
+2.39096e+08 2.0367e+08 2.38747e+08 2.41561e+08 2.22843e+08 1.63777e+08 2.29607e+08 2.30893e+08 2.29481e+08 
+[partition.cpp:329:INFO] With 9 parts, max estimated RAM usage: 114.033GB, budget given is 32
+[partition.cpp:312:INFO] Processing global k-means (kmeans_partitioning Step)
+[partition.cpp:184:INFO] Estimated cluster sizes: 
+1.73549e+08 1.87033e+08 2.17016e+08 1.73131e+08 2.13595e+08 2.21356e+08 1.40728e+08 1.75481e+08 2.6988e+08 2.28404e+08 
+[partition.cpp:329:INFO] With 10 parts, max estimated RAM usage: 127.402GB, budget given is 32
+[partition.cpp:312:INFO] Processing global k-means (kmeans_partitioning Step)
+[partition.cpp:184:INFO] Estimated cluster sizes: 
+1.75903e+08 1.93781e+08 1.89125e+08 1.67912e+08 1.9652e+08 1.91757e+08 1.62943e+08 2.27723e+08 1.84383e+08 1.34381e+08 1.74803e+08 
+[partition.cpp:329:INFO] With 11 parts, max estimated RAM usage: 107.501GB, budget given is 32
+[partition.cpp:312:INFO] Processing global k-means (kmeans_partitioning Step)
+[partition.cpp:184:INFO] Estimated cluster sizes: 
+1.9089e+08 1.59887e+08 1.63671e+08 1.62598e+08 1.63423e+08 1.74696e+08 1.5375e+08 1.27106e+08 2.07846e+08 1.61835e+08 1.23708e+08 2.10916e+08 
+[partition.cpp:329:INFO] With 12 parts, max estimated RAM usage: 99.5668GB, budget given is 32
+[partition.cpp:312:INFO] Processing global k-means (kmeans_partitioning Step)
+[partition.cpp:184:INFO] Estimated cluster sizes: 
+1.65897e+08 1.60668e+08 1.50847e+08 1.28829e+08 1.56582e+08 1.63315e+08 1.68413e+08 1.5711e+08 2.04332e+08 1.23702e+08 1.25701e+08 1.75049e+08 1.18945e+08 
+[partition.cpp:329:INFO] With 13 parts, max estimated RAM usage: 96.4588GB, budget given is 32
+[partition.cpp:312:INFO] Processing global k-means (kmeans_partitioning Step)
+[partition.cpp:184:INFO] Estimated cluster sizes: 
+1.5605e+08 1.56173e+08 1.16617e+08 1.51061e+08 1.55196e+08 1.52708e+08 1.15514e+08 2.37598e+08 1.48701e+08 1.24754e+08 9.33171e+07 1.47863e+08 1.07596e+08 1.37205e+08 
+[partition.cpp:329:INFO] With 14 parts, max estimated RAM usage: 112.163GB, budget given is 32
+[partition.cpp:312:INFO] Processing global k-means (kmeans_partitioning Step)
+[partition.cpp:184:INFO] Estimated cluster sizes: 
+1.45205e+08 1.24934e+08 1.33004e+08 1.1467e+08 1.32986e+08 1.12859e+08 1.52235e+08 1.81196e+08 9.57075e+07 1.14598e+08 1.54683e+08 1.08792e+08 1.89905e+08 1.44728e+08 9.46214e+07 
+[partition.cpp:329:INFO] With 15 parts, max estimated RAM usage: 89.6481GB, budget given is 32
+[partition.cpp:312:INFO] Processing global k-means (kmeans_partitioning Step)
+[partition.cpp:184:INFO] Estimated cluster sizes: 
+1.28841e+08 1.11889e+08 1.12377e+08 1.01902e+08 9.84075e+07 1.67023e+08 1.01423e+08 1.4078e+08 1.00455e+08 1.57104e+08 1.14859e+08 1.35225e+08 1.21685e+08 1.46385e+08 1.26348e+08 1.35675e+08 
+[partition.cpp:329:INFO] With 16 parts, max estimated RAM usage: 78.8463GB, budget given is 32
+[partition.cpp:312:INFO] Processing global k-means (kmeans_partitioning Step)
+[partition.cpp:184:INFO] Estimated cluster sizes: 
+1.14846e+08 1.00248e+08 1.02956e+08 1.40865e+08 1.06661e+08 1.24172e+08 1.22621e+08 1.28758e+08 1.22172e+08 8.58323e+07 1.34128e+08 1.41208e+08 1.03712e+08 1.20217e+08 1.48811e+08 1.16415e+08 8.55722e+07 
+[partition.cpp:329:INFO] With 17 parts, max estimated RAM usage: 70.249GB, budget given is 32
+[partition.cpp:312:INFO] Processing global k-means (kmeans_partitioning Step)
+[partition.cpp:184:INFO] Estimated cluster sizes: 
+7.50289e+07 1.09779e+08 1.02269e+08 1.01426e+08 1.19905e+08 9.21588e+07 1.04712e+08 1.56894e+08 1.18047e+08 1.18307e+08 1.01095e+08 1.0098e+08 1.45538e+08 1.28056e+08 1.11293e+08 1.10202e+08 1.0377e+08 1.00002e+08 
+[partition.cpp:329:INFO] With 18 parts, max estimated RAM usage: 74.0649GB, budget given is 32
+[partition.cpp:312:INFO] Processing global k-means (kmeans_partitioning Step)
+[partition.cpp:184:INFO] Estimated cluster sizes: 
+1.55217e+08 1.17786e+08 7.89217e+07 1.08624e+08 9.46914e+07 1.2362e+08 1.07583e+08 1.63683e+08 8.07377e+07 1.03381e+08 9.05525e+07 1.31774e+08 8.29611e+07 7.38124e+07 8.95595e+07 9.45985e+07 9.16184e+07 1.20187e+08 9.08069e+07 
+[partition.cpp:329:INFO] With 19 parts, max estimated RAM usage: 77.2697GB, budget given is 32
+[partition.cpp:312:INFO] Processing global k-means (kmeans_partitioning Step)
+[partition.cpp:184:INFO] Estimated cluster sizes: 
+9.04663e+07 1.02179e+08 1.04153e+08 1.17573e+08 7.8875e+07 1.22218e+08 8.81777e+07 8.68241e+07 1.16225e+08 9.03674e+07 1.0547e+08 8.75349e+07 9.791e+07 1.04262e+08 1.13858e+08 9.36411e+07 1.05562e+08 7.9472e+07 9.8294e+07 1.16759e+08 
+[partition.cpp:329:INFO] With 20 parts, max estimated RAM usage: 57.6953GB, budget given is 32
+[partition.cpp:312:INFO] Processing global k-means (kmeans_partitioning Step)
+[partition.cpp:184:INFO] Estimated cluster sizes: 
+9.39434e+07 9.73058e+07 1.21349e+08 9.80292e+07 1.14513e+08 8.3677e+07 1.03445e+08 7.92061e+07 8.02728e+07 1.13192e+08 9.6754e+07 8.11373e+07 9.97704e+07 9.36332e+07 8.77964e+07 1.10294e+08 8.82211e+07 7.75376e+07 8.29234e+07 1.01982e+08 9.52155e+07 
+[partition.cpp:329:INFO] With 21 parts, max estimated RAM usage: 57.2852GB, budget given is 32
+[partition.cpp:312:INFO] Processing global k-means (kmeans_partitioning Step)
+[partition.cpp:184:INFO] Estimated cluster sizes: 
+9.15854e+07 1.00653e+08 7.76726e+07 7.33101e+07 7.40014e+07 8.96542e+07 7.59916e+07 9.33781e+07 1.40894e+08 8.4176e+07 9.39984e+07 1.08876e+08 8.47177e+07 1.09934e+08 9.40223e+07 1.03306e+08 9.29993e+07 7.75072e+07 7.65728e+07 8.30869e+07 8.53964e+07 8.81936e+07 
+[partition.cpp:329:INFO] With 22 parts, max estimated RAM usage: 66.5118GB, budget given is 32
+[partition.cpp:312:INFO] Processing global k-means (kmeans_partitioning Step)
+[partition.cpp:184:INFO] Estimated cluster sizes: 
+8.37076e+07 8.22382e+07 7.67116e+07 9.16987e+07 8.92271e+07 8.73442e+07 8.07655e+07 7.48619e+07 1.07803e+08 7.33441e+07 9.65321e+07 9.65111e+07 7.71018e+07 7.97043e+07 7.45434e+07 8.35462e+07 1.00528e+08 7.57326e+07 9.22873e+07 1.07358e+08 8.71229e+07 7.55093e+07 1.05601e+08 
+[partition.cpp:329:INFO] With 23 parts, max estimated RAM usage: 50.8903GB, budget given is 32
+[partition.cpp:312:INFO] Processing global k-means (kmeans_partitioning Step)
+[partition.cpp:184:INFO] Estimated cluster sizes: 
+7.40084e+07 8.6565e+07 8.70729e+07 9.21066e+07 9.03657e+07 1.02746e+08 7.32671e+07 8.71315e+07 6.43515e+07 1.10676e+08 7.88579e+07 6.425e+07 8.0237e+07 7.53467e+07 7.5867e+07 1.07171e+08 6.53706e+07 8.52336e+07 7.37752e+07 9.25151e+07 7.37607e+07 7.21033e+07 9.5927e+07 9.0708e+07 
+[partition.cpp:329:INFO] With 24 parts, max estimated RAM usage: 52.2467GB, budget given is 32
+[partition.cpp:312:INFO] Processing global k-means (kmeans_partitioning Step)
+[partition.cpp:184:INFO] Estimated cluster sizes: 
+9.13228e+07 7.65217e+07 7.36502e+07 8.94068e+07 9.17835e+07 5.85554e+07 7.38634e+07 1.0485e+08 5.67707e+07 7.1041e+07 6.86944e+07 8.4875e+07 7.13837e+07 8.46292e+07 7.40813e+07 7.71642e+07 8.81118e+07 7.94621e+07 9.46259e+07 7.94768e+07 7.09472e+07 7.99494e+07 9.90672e+07 8.83879e+07 7.19241e+07 
+[partition.cpp:329:INFO] With 25 parts, max estimated RAM usage: 49.4966GB, budget given is 32
+[partition.cpp:312:INFO] Processing global k-means (kmeans_partitioning Step)
+[partition.cpp:184:INFO] Estimated cluster sizes: 
+8.46592e+07 7.47943e+07 7.21628e+07 7.00664e+07 6.53465e+07 9.55353e+07 6.72792e+07 5.61259e+07 8.74538e+07 7.09955e+07 7.64708e+07 7.84676e+07 6.7511e+07 6.28486e+07 6.52472e+07 7.96644e+07 9.83632e+07 6.51519e+07 7.66648e+07 8.20853e+07 8.29217e+07 7.76769e+07 7.73378e+07 9.414e+07 7.7588e+07 9.39669e+07 
+[partition.cpp:329:INFO] With 26 parts, max estimated RAM usage: 46.4342GB, budget given is 32
+[partition.cpp:312:INFO] Processing global k-means (kmeans_partitioning Step)
+[partition.cpp:184:INFO] Estimated cluster sizes: 
+7.09075e+07 6.96729e+07 6.32889e+07 5.63414e+07 8.97653e+07 8.51004e+07 7.29059e+07 6.32795e+07 6.64826e+07 9.1156e+07 7.8354e+07 8.39806e+07 7.40513e+07 6.45051e+07 7.87253e+07 7.4873e+07 7.41582e+07 6.53199e+07 7.33293e+07 8.67008e+07 8.70657e+07 6.52613e+07 5.48116e+07 8.33359e+07 8.29542e+07 7.28471e+07 7.04331e+07 
+[partition.cpp:329:INFO] With 27 parts, max estimated RAM usage: 43.0319GB, budget given is 32
+[partition.cpp:312:INFO] Processing global k-means (kmeans_partitioning Step)
+[partition.cpp:184:INFO] Estimated cluster sizes: 
+7.69773e+07 8.45931e+07 5.18407e+07 7.02708e+07 7.64408e+07 7.82791e+07 6.93165e+07 7.03101e+07 6.8884e+07 7.37863e+07 6.77429e+07 5.97405e+07 9.81617e+07 7.85189e+07 6.36603e+07 7.69201e+07 5.63575e+07 8.56741e+07 8.14859e+07 6.73297e+07 6.54385e+07 6.99006e+07 6.05789e+07 8.87759e+07 6.17464e+07 6.33583e+07 7.46368e+07 5.96017e+07 
+[partition.cpp:329:INFO] With 28 parts, max estimated RAM usage: 46.3391GB, budget given is 32
+[partition.cpp:312:INFO] Processing global k-means (kmeans_partitioning Step)
+[partition.cpp:184:INFO] Estimated cluster sizes: 
+7.25385e+07 7.01106e+07 5.69183e+07 6.28698e+07 6.19478e+07 6.18166e+07 5.88941e+07 7.97521e+07 6.66317e+07 7.69763e+07 6.93238e+07 7.74432e+07 8.56893e+07 6.91391e+07 7.30638e+07 6.72459e+07 8.16769e+07 9.05266e+07 5.74331e+07 5.69519e+07 7.08824e+07 6.30297e+07 6.20715e+07 5.37567e+07 6.54886e+07 8.13346e+07 7.62688e+07 6.67942e+07 6.43975e+07 
+[partition.cpp:329:INFO] With 29 parts, max estimated RAM usage: 42.7348GB, budget given is 32
+[partition.cpp:312:INFO] Processing global k-means (kmeans_partitioning Step)
+[partition.cpp:184:INFO] Estimated cluster sizes: 
+5.54294e+07 6.25322e+07 5.00121e+07 6.21802e+07 7.48422e+07 6.70043e+07 7.1972e+07 6.62178e+07 7.88245e+07 7.14632e+07 7.05902e+07 7.37101e+07 7.65205e+07 6.35706e+07 6.11421e+07 8.11375e+07 6.73448e+07 5.34464e+07 8.23303e+07 6.74079e+07 5.00674e+07 8.07779e+07 6.95359e+07 7.02596e+07 6.57929e+07 6.14921e+07 5.77133e+07 6.96198e+07 5.75903e+07 5.88731e+07 
+[partition.cpp:329:INFO] With 30 parts, max estimated RAM usage: 38.8656GB, budget given is 32
+[partition.cpp:312:INFO] Processing global k-means (kmeans_partitioning Step)
+错误: 步骤1失败，退出码: 143
